@@ -1,3 +1,4 @@
 nome: Felipe gondin da silva
 
 eu gosto de praticar programa√ß√£o e apreder e entender novos conteudos, minha area mais praticada e o python. atualizaá∆o de teste 
+Linha adicionada por felipe 
